@@ -1,0 +1,35 @@
+MA MIFTAHUL ULUM SUCOLOR — PAKET WEBSITE & PORTAL MADRASAH
+
+1. WEBSITE DAN PORTAL
+   - Ekstrak ZIP ke komputer.
+   - Buka README.md dan DEPLOYMENT.md.
+   - Tanpa database, jalankan npm install lalu npm run dev.
+   - Klik Login Portal > Pratinjau Portal Demo untuk mencoba dashboard contoh.
+
+2. DATABASE SUPABASE
+   - Project baru/kosong: jalankan seluruh supabase/schema.sql satu kali.
+   - Jika project sudah menjalankan schema website MA versi awal: jalankan hanya
+     supabase/migrations/20261209_academic_modules.sql.
+   - Buat akun admin di Supabase Authentication > Users, lalu jalankan SQL
+     promosi role admin sebagaimana contoh di DEPLOYMENT.md.
+   - Isi VITE_SUPABASE_URL dan VITE_SUPABASE_ANON_KEY. Jangan pernah gunakan
+     service_role key pada frontend.
+
+3. DEPLOY WEBSITE
+   - Unggah source ke repository GitHub.
+   - Hubungkan repository ke Vercel (Vite, build: npm run build, output: dist).
+   - Isi environment variables dari .env.example, lalu deploy.
+
+4. RDM KEMENAG
+   - File rdm-installer/index.php adalah mini installer yang Anda berikan.
+   - Pasang di hosting PHP tersendiri yang memenuhi syarat installer.
+   - Jangan unggah file tersebut ke Vercel.
+   - Setelah RDM selesai dipasang, isi VITE_RDM_URL dan redeploy website.
+
+PENTING
+   - Mode demo memakai data contoh sementara; bukan data siswa/guru sungguhan.
+   - E-Rapor dan Buku Induk pada portal adalah modul pendamping.
+   - RDM resmi tetap aplikasi terpisah. Installer yang diberikan tidak
+     menyediakan dokumentasi API untuk sinkronisasi otomatis.
+   - Website belum online sampai pemilik akun menyelesaikan setup Supabase
+     dan deployment Vercel.
